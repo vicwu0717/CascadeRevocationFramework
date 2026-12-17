@@ -137,6 +137,22 @@ PART=B DEPTHS=5,10 npx hardhat run scripts/sepolia_measure.js --network sepolia
 
 Part A registers certID 111, 222, 333 with the shipped proofs, adds two edges and revokes 111; it can be completed once per registry. Part B deploys its own measurement registry with `MockVerifier`, which accepts any proof and must never be used as a trust anchor. Results are written to `results_sepolia/`.
 
+## Example outputs (Sepolia terminal screenshots)
+
+The screenshots below show the terminal output of the Sepolia runs described above. They are illustrative only; the JSON files in `results_sepolia/` are the authoritative records of the measurements reported in the paper. In the first screenshot the RPC endpoint URL (which contains a provider API key) has been masked; no private key is displayed.
+
+**1. Deployment of `Groth16Verifier` and `RevocationRegistry` on Sepolia** (`npm run deploy:sepolia`). The addresses are the Part A addresses given above.
+
+![Sepolia deployment](docs/screenshots/01_sepolia_deployment.png)
+
+**2. Part A: real Groth16 proofs on Sepolia** (authorize one issuer, register three certificates, add two dependency edges, revoke the root with a cascade of depth 2). Raw output: `results_sepolia/measure_sepolia_1797472416995.json`.
+
+![Sepolia Part A](docs/screenshots/02_sepolia_part_a_real_proofs.png)
+
+**3. Part B: `revokeCascade` versus depth with `MockVerifier`** (depths 5, 10, 20 and 32; measurement only, not a trust anchor). Raw output: `results_sepolia/measure_sepolia_1797474638119.json`.
+
+![Sepolia Part B](docs/screenshots/03_sepolia_part_b_depth_sweep.png)
+
 ## Limitations
 
 - Proof of concept, not audited.
