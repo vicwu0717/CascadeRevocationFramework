@@ -1,0 +1,16 @@
+{
+  "name": "certificate-verifier-circuits",
+  "version": "1.0.0",
+  "description": "Circom circuit (CertificateVerifier(20,5)) and Groth16 setup scripts for the cascading revocation PoC",
+  "private": true,
+  "scripts": {
+    "compile": "bash scripts/1_compile.sh",
+    "phase2": "node run_phase2.js"
+  },
+  "dependencies": {
+    "circomlib": "^2.0.5",
+    "circomlibjs": "^0.1.7",
+    "snarkjs": "^0.7.0",
+    "ffjavascript": "^0.3.0"
+  }
+}

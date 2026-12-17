@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-12-16T00:11:33.855Z",
+  "verifyProof_gas": "220880",
+  "verifyProof_receipt_gasUsed": "220880",
+  "intrinsic_gas": 25800,
+  "verifyProof_execution_gas": 195080,
+  "verifyProof_result": true,
+  "certID": "789012"
+}

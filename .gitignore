@@ -1,0 +1,12 @@
+node_modules/
+artifacts/
+cache/
+coverage/
+core.*
+.env
+*.wtns
+*.bak*
+circuits/build/zkey_0000.zkey
+circuits/build/pot13_0000.ptau
+circuits/build/pot13_0001.ptau
+circuits/build/pot13_beacon.ptau

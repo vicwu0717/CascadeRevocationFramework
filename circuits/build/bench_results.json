@@ -1,0 +1,89 @@
+{
+  "timestamp": "2026-12-16T00:15:04.745Z",
+  "platform": "Node.js v26.13.0, Linux x64",
+  "cpu": "AMD EPYC 9R14, 48 logical CPUs",
+  "total_mem_gib": 92.3,
+  "kernel": "6.1.190",
+  "circuit": {
+    "name": "CertificateVerifier(20,5)",
+    "constraints": 5221,
+    "variables": 5249,
+    "public_inputs": 2,
+    "private_inputs": 46
+  },
+  "n_trials": 10,
+  "witness_gen_ms": {
+    "mean": 94.3,
+    "median": 93.8,
+    "min": 85.5,
+    "max": 105.3,
+    "raw": [
+      103.3,
+      94.2,
+      97.5,
+      85.5,
+      88.1,
+      90.3,
+      91.6,
+      94.1,
+      105.3,
+      93.4
+    ]
+  },
+  "proof_gen_ms": {
+    "mean": 1354.4,
+    "median": 1353.9,
+    "min": 1329.4,
+    "max": 1385.1,
+    "raw": [
+      1373.4,
+      1385.1,
+      1339.2,
+      1329.4,
+      1339.4,
+      1353.1,
+      1349.7,
+      1362.6,
+      1354.8,
+      1357.4
+    ]
+  },
+  "total_prove_ms": {
+    "mean": 1448.7,
+    "median": 1447.1,
+    "min": 1414.9,
+    "max": 1479.3,
+    "raw": [
+      1476.7,
+      1479.3,
+      1436.7,
+      1414.9,
+      1427.5,
+      1443.4,
+      1441.3,
+      1456.7,
+      1460.1,
+      1450.9
+    ]
+  },
+  "offchain_verify_ms": {
+    "mean": 11,
+    "median": 10.1,
+    "min": 9.9,
+    "max": 14.2,
+    "raw": [
+      10.5,
+      14.2,
+      13.8,
+      11.3,
+      10.2,
+      10.1,
+      10,
+      10,
+      10,
+      9.9
+    ]
+  },
+  "proof_json_bytes": 858,
+  "calldata_abi_bytes": 320
+}

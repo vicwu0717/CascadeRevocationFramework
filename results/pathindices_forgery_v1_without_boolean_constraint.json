@@ -1,0 +1,14 @@
+{
+  "label": "v1_without_boolean_constraint",
+  "circuitBuild": "../../work/circ/orig/build",
+  "forgedCertID": "999",
+  "merkleRoot": "2583930892404600356560846355743234881816422282542237346387451771807914974137",
+  "nonBooleanIndex": "16014000983213808447394479693865969144822599205187757162082093303849593733206",
+  "witnessGenerated": true,
+  "proofVerifies": true,
+  "error": null,
+  "publicSignals": [
+    "999",
+    "2583930892404600356560846355743234881816422282542237346387451771807914974137"
+  ]
+}

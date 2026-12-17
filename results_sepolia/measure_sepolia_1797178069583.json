@@ -1,0 +1,65 @@
+{
+  "network": "sepolia",
+  "chainId": "11155111",
+  "signer": "0x8816aF6eb5fF1Bd9780DA807317E64CF472D1Cf4",
+  "part": "B",
+  "did": "did:example:issuer001",
+  "registryAddress": "0x97af02d3c1D725505368BeA4DDFA02a623002D6A",
+  "records": [
+    {
+      "label": "authorizeIssuer",
+      "txHash": "0xc537096244f391af7dd7fdf6e135c37d2635f461241d5ed9d68983f58dfded3e",
+      "blockNumber": 12329933,
+      "blockTimestamp": 1797176076,
+      "gasUsed": "242259",
+      "effectiveGasPriceWei": "10",
+      "feeWei": "2422590",
+      "submitMs": 581,
+      "confirmMs": 11751
+    },
+    {
+      "label": "revokeCascade depth 5",
+      "txHash": "0x8216e9536bf15aada319afc8c5b936de40bc45b09da4e7d78bab8ada6a7b4960",
+      "blockNumber": 12329945,
+      "blockTimestamp": 1797176232,
+      "gasUsed": "749857",
+      "effectiveGasPriceWei": "200010",
+      "feeWei": "149978898570",
+      "submitMs": 589,
+      "confirmMs": 10332
+    },
+    {
+      "label": "revokeCascade depth 10",
+      "txHash": "0xdf64033b8f7951548b32008e19b1661223228de07da9c04c256e39f00ecd8b0d",
+      "blockNumber": 12329968,
+      "blockTimestamp": 1797176520,
+      "gasUsed": "1348387",
+      "effectiveGasPriceWei": "13",
+      "feeWei": "17529031",
+      "submitMs": 665,
+      "confirmMs": 12078
+    },
+    {
+      "label": "revokeCascade depth 20",
+      "txHash": "0xac75ca14d694b30ff8c6b1252736efb7aef593b684f273f6b6a528ea405aee1e",
+      "blockNumber": 12330017,
+      "blockTimestamp": 1797177108,
+      "gasUsed": "2545447",
+      "effectiveGasPriceWei": "10",
+      "feeWei": "25454470",
+      "submitMs": 377,
+      "confirmMs": 11307
+    },
+    {
+      "label": "revokeCascade depth 32",
+      "txHash": "0x068a31e11667e5dcbe217f8486f4a6f8861f10b443c6123fb9e3ba3355bdeee8",
+      "blockNumber": 12330093,
+      "blockTimestamp": 1797178068,
+      "gasUsed": "3981907",
+      "effectiveGasPriceWei": "200008",
+      "feeWei": "796413255256",
+      "submitMs": 580,
+      "confirmMs": 11551
+    }
+  ]
+}

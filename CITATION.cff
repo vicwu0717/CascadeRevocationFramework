@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "zk-cascade-revocation: reference implementation of a privacy-preserving cascading revocation framework for supply chain compliance certificates"
+version: "v1.0.0"
+date-released: "2026-12-17"
+repository-code: "https://github.com/vicwu0717/CascadeRevocationFramework"
+# After Zenodo has minted the DOI, add the line below (and nothing else needs to change):
+# doi: "10.5281/zenodo.XXXXXXX"
+license: MIT
+authors:
+  - family-names: "Chen"
+    given-names: "Yu-Wei"
+    affiliation: "Department of Information and Finance Management, National Taipei University of Technology, Taipei 10608, Taiwan"
+  - family-names: "Wu"
+    given-names: "Huan-Yu"
+    affiliation: "Ph.D. Program of the College of Management, National Taipei University of Technology, Taipei 10608, Taiwan"
+    email: "vicwu0717@gmail.com"
+keywords:
+  - zk-SNARKs
+  - smart contracts
+  - certificate revocation
+  - supply chain
+  - Groth16
+  - Circom
+  - Solidity

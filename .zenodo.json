@@ -1,0 +1,25 @@
+{
+  "title": "zk-cascade-revocation: reference implementation of a privacy-preserving cascading revocation framework for supply chain compliance certificates",
+  "upload_type": "software",
+  "description": "Solidity smart contracts, Circom circuit, Groth16 setup scripts, Hardhat test suite (130 tests), benchmark scripts and raw benchmark outputs accompanying the manuscript 'A Privacy-Preserving and Cascading Revocation Framework for Supply Chain Compliance Certificates Using zk-SNARKs and Smart Contracts'. Research proof of concept; not audited. The bundled Groth16 trusted setup is local and not suitable for production use.",
+  "creators": [
+    {
+      "name": "Chen, Yu-Wei",
+      "affiliation": "Department of Information and Finance Management, National Taipei University of Technology, Taipei 10608, Taiwan"
+    },
+    {
+      "name": "Wu, Huan-Yu",
+      "affiliation": "Ph.D. Program of the College of Management, National Taipei University of Technology, Taipei 10608, Taiwan"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["zk-SNARKs", "smart contracts", "certificate revocation", "supply chain", "Groth16", "Circom", "Solidity"],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/vicwu0717/CascadeRevocationFramework",
+      "scheme": "url"
+    }
+  ]
+}

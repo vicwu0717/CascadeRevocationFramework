@@ -1,0 +1,65 @@
+{
+  "network": "sepolia",
+  "chainId": "11155111",
+  "signer": "0x8816aF6eb5fF1Bd9780DA807317E64CF472D1Cf4",
+  "part": "B",
+  "did": "did:example:issuer001",
+  "registryAddress": null,
+  "records": [
+    {
+      "label": "authorizeIssuer",
+      "txHash": "0x3a83e4ec1493f7657e810ed2f44a7dbe3ae5e74804103d7c13e453e81162c70b",
+      "blockNumber": 12353180,
+      "blockTimestamp": 1797472716,
+      "gasUsed": "242259",
+      "effectiveGasPriceWei": "200000020",
+      "feeWei": "48451804845180",
+      "submitMs": 303,
+      "confirmMs": 10044
+    },
+    {
+      "label": "revokeCascade depth 5",
+      "txHash": "0x94bfba6b9b8274a06d1118f92d723cc4f6cffeb3d54f0cbca2f96d43845af79a",
+      "blockNumber": 12353192,
+      "blockTimestamp": 1797472872,
+      "gasUsed": "749857",
+      "effectiveGasPriceWei": "1000000000",
+      "feeWei": "749857000000000",
+      "submitMs": 443,
+      "confirmMs": 24638
+    },
+    {
+      "label": "revokeCascade depth 10",
+      "txHash": "0x1470d7330ca782ed053aa9d81c92afbd868ebefa4b6aa41c2944fe98102384e6",
+      "blockNumber": 12353214,
+      "blockTimestamp": 1797473160,
+      "gasUsed": "1348387",
+      "effectiveGasPriceWei": "1000000000",
+      "feeWei": "1348387000000000",
+      "submitMs": 318,
+      "confirmMs": 12574
+    },
+    {
+      "label": "revokeCascade depth 20",
+      "txHash": "0x63ad391f59cde13863b9b2356351db80acfc70aed99f0c1c685805d6c6576c0c",
+      "blockNumber": 12353256,
+      "blockTimestamp": 1797473736,
+      "gasUsed": "2545447",
+      "effectiveGasPriceWei": "67",
+      "feeWei": "170544949",
+      "submitMs": 349,
+      "confirmMs": 11581
+    },
+    {
+      "label": "revokeCascade depth 32",
+      "txHash": "0x325be6a7e28c7f19fa1889af3373be6de4ad4f88f4e88f37bc8e416ff38fd285",
+      "blockNumber": 12353323,
+      "blockTimestamp": 1797474636,
+      "gasUsed": "3981907",
+      "effectiveGasPriceWei": "50026",
+      "feeWei": "199198879582",
+      "submitMs": 1426,
+      "confirmMs": 9964
+    }
+  ]
+}

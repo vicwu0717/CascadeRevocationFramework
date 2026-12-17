@@ -1,0 +1,21 @@
+{
+  "name": "revocation-contracts",
+  "version": "1.0.0",
+  "description": "Reference implementation of a privacy-preserving cascading revocation framework (zk-SNARKs + smart contracts)",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "deploy:sepolia": "npx hardhat run scripts/deploy.js --network sepolia"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.6"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "circomlibjs": "^0.1.7",
+    "hardhat": "^2.19.4",
+    "snarkjs": "^0.7.6"
+  },
+  "license": "MIT",
+  "private": true
+}

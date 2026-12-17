@@ -1,0 +1,87 @@
+{
+  "network": "sepolia",
+  "chainId": "11155111",
+  "signer": "0x8816aF6eb5fF1Bd9780DA807317E64CF472D1Cf4",
+  "part": "A",
+  "did": "did:example:issuer001",
+  "registryAddress": "0x97af02d3c1D725505368BeA4DDFA02a623002D6A",
+  "records": [
+    {
+      "label": "authorizeIssuer",
+      "txHash": "0x7c464844b83bfb1f71ecc72c10ab0f3134704744431b127e9b117d90d861bffa",
+      "blockNumber": 12329919,
+      "blockTimestamp": 1797175896,
+      "gasUsed": "242259",
+      "effectiveGasPriceWei": "14",
+      "feeWei": "3391626",
+      "submitMs": 599,
+      "confirmMs": 3972
+    },
+    {
+      "label": "registerCertificate 111",
+      "txHash": "0x7ff70582c78c19a7fbdf45352ecf05a68ca22e8309986bf3501a788cbd0195ae",
+      "blockNumber": 12329920,
+      "blockTimestamp": 1797175908,
+      "gasUsed": "789108",
+      "effectiveGasPriceWei": "14",
+      "feeWei": "11047512",
+      "submitMs": 337,
+      "confirmMs": 13750
+    },
+    {
+      "label": "registerCertificate 222",
+      "txHash": "0x3beee3f7c609a0f0e2c22104a9be0013ba3f77b82a65105d8f8b7dc4b7453b3a",
+      "blockNumber": 12329921,
+      "blockTimestamp": 1797175920,
+      "gasUsed": "789108",
+      "effectiveGasPriceWei": "14",
+      "feeWei": "11047512",
+      "submitMs": 610,
+      "confirmMs": 10635
+    },
+    {
+      "label": "registerCertificate 333",
+      "txHash": "0xeac5a24aab25024eb9bca6bcdc0e4fb72234156473979d4f5f0351e610d45cab",
+      "blockNumber": 12329923,
+      "blockTimestamp": 1797175944,
+      "gasUsed": "789132",
+      "effectiveGasPriceWei": "200010",
+      "feeWei": "157834291320",
+      "submitMs": 743,
+      "confirmMs": 22336
+    },
+    {
+      "label": "addDependency 111->222",
+      "txHash": "0x582453a12d6757cb71f0d265abcdb8fab6d6ece3a6d3ffa1d39fac2d6b60aebf",
+      "blockNumber": 12329924,
+      "blockTimestamp": 1797175956,
+      "gasUsed": "475750",
+      "effectiveGasPriceWei": "12",
+      "feeWei": "5709000",
+      "submitMs": 314,
+      "confirmMs": 13233
+    },
+    {
+      "label": "addDependency 222->333",
+      "txHash": "0x2cbf117e55a749511f4aa8a40f586d5f4683336afc2a8fcd539d9282a49e1140",
+      "blockNumber": 12329925,
+      "blockTimestamp": 1797175968,
+      "gasUsed": "475762",
+      "effectiveGasPriceWei": "12",
+      "feeWei": "5709144",
+      "submitMs": 585,
+      "confirmMs": 8861
+    },
+    {
+      "label": "revokeCascade 111 (depth 2)",
+      "txHash": "0xa42ff68c8ba28a7d239f65462f5f6bff69133008d5b55d3c1914bf1d360304eb",
+      "blockNumber": 12329926,
+      "blockTimestamp": 1797175980,
+      "gasUsed": "390751",
+      "effectiveGasPriceWei": "12",
+      "feeWei": "4689012",
+      "submitMs": 559,
+      "confirmMs": 11962
+    }
+  ]
+}

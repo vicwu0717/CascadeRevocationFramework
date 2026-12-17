@@ -1,0 +1,10 @@
+{
+  "label": "v2_with_boolean_constraint",
+  "circuitBuild": "circuits/build",
+  "forgedCertID": "999",
+  "merkleRoot": "2583930892404600356560846355743234881816422282542237346387451771807914974137",
+  "nonBooleanIndex": "16014000983213808447394479693865969144822599205187757162082093303849593733206",
+  "witnessGenerated": false,
+  "proofVerifies": null,
+  "error": "<repo>/circuits/build/certificate_verifier_js/witness_calculator.js:161 |                     throw new Error(err); |                           ^"
+}

@@ -1,0 +1,150 @@
+[
+ {
+  "family": "star",
+  "name": "star fan-out 428",
+  "V": 429,
+  "E": 428,
+  "levels": 1,
+  "reps": [
+   {
+    "firstOk": true,
+    "firstGas": 16757808,
+    "firstErr": null,
+    "firstMs": 37.92815,
+    "revokedAfterFirst": 0.5990675990675991,
+    "pendingAfterFirst": 172,
+    "strategy": "revokeCascade + continueCascade",
+    "totalTxs": 3,
+    "totalGas": 22308540,
+    "finalCompletion": 1
+   },
+   {
+    "firstOk": true,
+    "firstGas": 16757808,
+    "firstErr": null,
+    "firstMs": 36.317642,
+    "revokedAfterFirst": 0.5990675990675991,
+    "pendingAfterFirst": 172,
+    "strategy": "revokeCascade + continueCascade",
+    "totalTxs": 3,
+    "totalGas": 22308540,
+    "finalCompletion": 1
+   },
+   {
+    "firstOk": true,
+    "firstGas": 16757808,
+    "firstErr": null,
+    "firstMs": 40.71736,
+    "revokedAfterFirst": 0.5990675990675991,
+    "pendingAfterFirst": 172,
+    "strategy": "revokeCascade + continueCascade",
+    "totalTxs": 3,
+    "totalGas": 22308540,
+    "finalCompletion": 1
+   },
+   {
+    "firstOk": true,
+    "firstGas": 16757808,
+    "firstErr": null,
+    "firstMs": 68.692716,
+    "revokedAfterFirst": 0.5990675990675991,
+    "pendingAfterFirst": 172,
+    "strategy": "revokeCascade + continueCascade",
+    "totalTxs": 3,
+    "totalGas": 22308540,
+    "finalCompletion": 1
+   },
+   {
+    "firstOk": true,
+    "firstGas": 16757808,
+    "firstErr": null,
+    "firstMs": 33.430724,
+    "revokedAfterFirst": 0.5990675990675991,
+    "pendingAfterFirst": 172,
+    "strategy": "revokeCascade + continueCascade",
+    "totalTxs": 3,
+    "totalGas": 22308540,
+    "finalCompletion": 1
+   }
+  ]
+ },
+ {
+  "family": "star",
+  "name": "star fan-out 429",
+  "V": 430,
+  "E": 429,
+  "levels": 1,
+  "reps": [
+   {
+    "firstOk": false,
+    "firstGas": 16777216,
+    "firstErr": "out-of-gas",
+    "firstMs": 39.665861,
+    "revokedAfterFirst": 0,
+    "pendingAfterFirst": 0,
+    "strategy": "partitioned (cut level 1)",
+    "totalTxs": 431,
+    "totalGas": 49263758,
+    "fallbackTxs": 430,
+    "fallbackGas": 32486542,
+    "finalCompletion": 1
+   },
+   {
+    "firstOk": false,
+    "firstGas": 16777216,
+    "firstErr": "out-of-gas",
+    "firstMs": 19.960608,
+    "revokedAfterFirst": 0,
+    "pendingAfterFirst": 0,
+    "strategy": "partitioned (cut level 1)",
+    "totalTxs": 431,
+    "totalGas": 49263758,
+    "fallbackTxs": 430,
+    "fallbackGas": 32486542,
+    "finalCompletion": 1
+   },
+   {
+    "firstOk": false,
+    "firstGas": 16777216,
+    "firstErr": "out-of-gas",
+    "firstMs": 19.176222,
+    "revokedAfterFirst": 0,
+    "pendingAfterFirst": 0,
+    "strategy": "partitioned (cut level 1)",
+    "totalTxs": 431,
+    "totalGas": 49263758,
+    "fallbackTxs": 430,
+    "fallbackGas": 32486542,
+    "finalCompletion": 1
+   },
+   {
+    "firstOk": false,
+    "firstGas": 16777216,
+    "firstErr": "out-of-gas",
+    "firstMs": 18.103926,
+    "revokedAfterFirst": 0,
+    "pendingAfterFirst": 0,
+    "strategy": "partitioned (cut level 1)",
+    "totalTxs": 431,
+    "totalGas": 49263758,
+    "fallbackTxs": 430,
+    "fallbackGas": 32486542,
+    "finalCompletion": 1
+   },
+   {
+    "firstOk": false,
+    "firstGas": 16777216,
+    "firstErr": "out-of-gas",
+    "firstMs": 22.36294,
+    "revokedAfterFirst": 0,
+    "pendingAfterFirst": 0,
+    "strategy": "partitioned (cut level 1)",
+    "totalTxs": 431,
+    "totalGas": 49263758,
+    "fallbackTxs": 430,
+    "fallbackGas": 32486542,
+    "finalCompletion": 1
+   }
+  ]
+ }
+]
