@@ -10,7 +10,7 @@ The repository contains the Solidity smart contracts, the Circom circuit, the Gr
 > The Groth16 trusted setup shipped here was produced locally for experimentation (single-party Powers of Tau of size 2^13 with a fixed public beacon). It provides **no** setup-security guarantee and must be replaced by a multi-party ceremony before any production use.
 
 - Source repository: <https://github.com/vicwu0717/CascadeRevocationFramework>
-- Archived release (Zenodo): the DOI is displayed on the Zenodo record of release v1.0.0 (concept DOI: all versions; version DOI: this release)
+- Archived release (Zenodo): [10.5281/zenodo.25314813](https://doi.org/10.5281/zenodo.25314813)
 - License: MIT (see `LICENSE`)
 
 ## What the framework does (short summary)
@@ -146,7 +146,7 @@ Part A registers certID 111, 222, 333 with the shipped proofs, adds two edges an
 
 ## Citation
 
-Please cite the archived release (see `CITATION.cff`) and the paper:
+Please cite the archived release (DOI: [10.5281/zenodo.25314813](https://doi.org/10.5281/zenodo.25314813); see also `CITATION.cff`) and the paper:
 
 Chen, Y.-W. and Wu, H.-Y. *A Privacy-Preserving and Cascading Revocation Framework for Supply Chain Compliance Certificates Using zk-SNARKs and Smart Contracts.* Scientific Reports (under revision).
 

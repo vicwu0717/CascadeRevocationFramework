@@ -4,8 +4,7 @@ title: "zk-cascade-revocation: reference implementation of a privacy-preserving 
 version: "v1.0.0"
 date-released: "2026-12-17"
 repository-code: "https://github.com/vicwu0717/CascadeRevocationFramework"
-# After Zenodo has minted the DOI, add the line below (and nothing else needs to change):
-# doi: "10.5281/zenodo.XXXXXXX"
+doi: "10.5281/zenodo.25314813"
 license: MIT
 authors:
   - family-names: "Chen"
